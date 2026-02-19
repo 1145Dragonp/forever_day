@@ -1,2 +1,2 @@
-# forever_day
+# foreverday
 mincraft datapack fo foreverday
